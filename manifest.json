@@ -1,0 +1,21 @@
+{
+  "name": "Last Stand: Day 100",
+  "short_name": "LastStand",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1a1a1a",
+  "theme_color": "#dc2626",
+  "orientation": "landscape",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3063/3063189.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3063/3063189.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
